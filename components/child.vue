@@ -1,3 +1,6 @@
+//TO DO LİST PROJECT
+
+
 <script setup>
 import { ref } from 'vue';
 const görev=ref('')
@@ -89,3 +92,4 @@ input{
   margin-top: 20px;
 }
 </style>
+
