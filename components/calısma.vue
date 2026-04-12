@@ -85,6 +85,7 @@ const kayitOl = () => {
             <p><strong>Ad:</strong> {{ snapshot.isim }}</p>
             <p><strong>Soyad:</strong> {{ snapshot.soyisim }}</p>
             <p><strong>E-posta:</strong> {{ snapshot.email }}</p>
+            <p><strong>Şifre:</strong> {{ password }}</p>
         </div>
     </div>
 </template>
