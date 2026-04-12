@@ -1,18 +1,11 @@
 <script setup>
-
-
-import deneme from './components/deneme.vue'
+import { ref } from 'vue';
+import { reactive } from 'vue';
+import calısma from './components/calısma.vue'
 
 </script>
 <template>
-    <deneme></deneme>
+    <calısma></calısma>
     
-
-    
-
-
 </template>
-<style scoped>
-
-
-</style>
+<style scoped></style>
