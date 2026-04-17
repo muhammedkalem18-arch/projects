@@ -1,11 +1,13 @@
 <script setup>
-import { ref } from 'vue';
-import { reactive } from 'vue';
-import calısma from './components/calısma.vue'
 
+import subject from './components/subject.vue';
+import calısma from './components/calısma.vue';
+import child from './components/child.vue'
+import deneme from './components/deneme.vue'
+import subject from './components/subject.vue';
+import { ref,reactive } from 'vue';
 </script>
 <template>
-    <calısma></calısma>
     
 </template>
 <style scoped></style>
